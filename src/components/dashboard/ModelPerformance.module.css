@@ -1,0 +1,119 @@
+/* ========================================
+   Model Performance Chart
+   ======================================== */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+}
+
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Chart */
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.metricName {
+  width: 80px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.bars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.barWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.bar {
+  height: 28px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-sm);
+  min-width: 60px;
+  position: relative;
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out-expo);
+  width: calc(var(--value) * 1%);
+}
+
+.bar.flight {
+  background: linear-gradient(90deg, rgba(163, 230, 53, 0.3), #a3e635);
+}
+
+.bar.house {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.3), #3b82f6);
+}
+
+.bar:hover {
+  transform: scaleY(1.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.barValue {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-bg);
+}
+
+.modelLabel {
+  width: 50px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}

@@ -7,6 +7,7 @@ const navLinks = [
   { href: '#work', label: 'Work' },
   { href: '#about', label: 'About' },
   { href: '#skills', label: 'Skills' },
+  { href: '/dashboard', label: 'Dashboard', external: true },
   { href: '#github', label: 'GitHub' },
   { href: '#contact', label: 'Contact' },
 ];
