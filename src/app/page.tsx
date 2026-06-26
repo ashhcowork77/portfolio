@@ -1,4 +1,4 @@
-import { Navbar, Hero, Work, About, Skills, Contact } from '@/components';
+import { Navbar, Hero, Work, About, Skills, GithubStats, Contact } from '@/components';
 import '../styles/globals.css';
 
 export default function Home() {
@@ -11,6 +11,7 @@ export default function Home() {
         <Work />
         <About />
         <Skills />
+        <GithubStats />
         <Contact />
       </main>
     </>
