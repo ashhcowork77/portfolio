@@ -1,0 +1,120 @@
+.card {
+  min-width: 0;
+}
+
+.media {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 1.98 / 1;
+  background: #f0f0f0;
+}
+
+.image {
+  object-fit: cover;
+  transition: transform 700ms var(--ease-editorial), filter 350ms ease;
+}
+
+.open {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: #000;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 250ms ease, transform 250ms var(--ease-editorial), background 220ms ease;
+}
+
+.copy {
+  padding-top: 24px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.titleRow h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+
+.titleRow > span {
+  color: #969696;
+  font-size: 0.85rem;
+}
+
+.copy p {
+  max-width: 94%;
+  margin: 0.32rem 0 0;
+  color: #666;
+  font-size: 1.05rem;
+  line-height: 1.48;
+  letter-spacing: -0.018em;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+  margin-top: 1rem;
+  color: #969696;
+  font-size: 0.78rem;
+}
+
+.tags span:not(:last-child)::after {
+  content: "·";
+  margin-left: 0.9rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card a:hover .image {
+    transform: scale(1.025);
+    filter: saturate(0.9);
+  }
+
+  .card a:hover .open {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .card a:hover .open:hover {
+    background: #464646;
+  }
+}
+
+@media (max-width: 760px) {
+  .media {
+    aspect-ratio: 1.62 / 1;
+  }
+
+  .open {
+    width: 46px;
+    height: 46px;
+    opacity: 1;
+    transform: none;
+  }
+
+  .copy {
+    padding-top: 18px;
+  }
+
+  .titleRow h3 {
+    font-size: 1.35rem;
+  }
+
+  .copy p {
+    max-width: none;
+    font-size: 1rem;
+  }
+}

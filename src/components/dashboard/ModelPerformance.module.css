@@ -1,0 +1,132 @@
+/* ========================================
+   Model Performance Chart
+   ======================================== */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  height: 100%;
+}
+
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Chart */
+.chart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.metricRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.metricName {
+  width: 80px;
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.bars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.barWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.bar {
+  height: 32px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-md);
+  min-width: 80px;
+  position: relative;
+  cursor: pointer;
+  transition: all var(--duration-fast) var(--ease-out-expo);
+}
+
+.bar.flight {
+  background: linear-gradient(90deg, rgba(163, 230, 53, 0.2), rgba(163, 230, 53, 0.5));
+  border: 1px solid rgba(163, 230, 53, 0.3);
+}
+
+.bar.house {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0.5));
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.bar:hover {
+  transform: scaleY(1.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.bar.flight:hover {
+  background: linear-gradient(90deg, rgba(163, 230, 53, 0.4), rgba(163, 230, 53, 0.7));
+  border-color: var(--color-accent);
+}
+
+.bar.house:hover {
+  background: linear-gradient(90deg, rgba(59, 130, 246, 0.4), rgba(59, 130, 246, 0.7));
+  border-color: #969696;
+}
+
+.barValue {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.modelLabel {
+  width: 50px;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-border);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+}
+
+.legendDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
