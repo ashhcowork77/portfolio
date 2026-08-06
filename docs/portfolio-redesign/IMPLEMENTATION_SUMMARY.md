@@ -15,11 +15,13 @@ The reference-matched redesign is implemented.
 ## Featured work
 
 1. Northline Realty
-2. Apprends
-3. Hospedaria Venite
-4. 3D DAIC
-5. Malaika Flipbook
-6. Shaxtti Bar & Kitchen
+2. Not Just A Stay
+3. Apprends
+4. Skeletron Music
+5. Hospedaria Venite
+6. 3D DAIC
+7. Malaika Flipbook
+8. Shaxtti Bar & Kitchen
 
 ## Verification
 

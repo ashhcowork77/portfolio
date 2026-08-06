@@ -20,7 +20,7 @@
 ## Functional review
 
 - In-page hero links navigate to Work and About.
-- All six project cards point to verified public repositories or a verified live deployment.
+- All eight project cards point to verified public repositories or verified live deployments.
 - The unresolved `3ddaic.com` domain is intentionally not linked; the verified GitHub repository is used instead.
 - Expertise rows expand through semantic controls.
 - Email, GitHub, LinkedIn, and dashboard links are present.
