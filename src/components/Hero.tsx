@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={`site-shell ${styles.inner}`}>
-        <p className={styles.eyebrow}>Data Scientist · ML Engineer</p>
+        <p className={styles.eyebrow}>M.Sc. Data Science Student · ML &amp; Product Builder</p>
 
         <div className={styles.composition}>
           <div className={styles.copy}>

@@ -3,7 +3,7 @@
 ## 1. Project identity
 
 - Owner: Aston Rodriguez
-- Role: Data Scientist and ML Engineer
+- Role: M.Sc. Data Science Student and ML & Product Builder
 - Location: Karnataka, India
 - Current portfolio: https://portfolio-gules-mu-16.vercel.app/
 - Visual reference: https://interactive-influence-024773.framer.app/
@@ -109,7 +109,7 @@ Keep the `/dashboard` route and link to it from the Work section. Restyle that r
 
 ### Hero
 
-- Eyebrow: `Data Scientist · ML Engineer`.
+- Eyebrow: `M.Sc. Data Science Student · ML & Product Builder`.
 - Main statement: two or three editorial lines that identify Aston and the value of his work.
 - Secondary statement: machine learning, statistical analysis, and visualization in muted gray.
 - Actions: `View selected work` and `Get in touch`.
@@ -158,7 +158,7 @@ Use blue interactive text and black explanatory text. Keep this section compact.
 - Reduce the current biography to two polished paragraphs.
 - Include Karnataka, India as secondary profile metadata.
 - Add minimalist rows for:
-  - M.Sc. Data Science, Kristu Jayanti College, expected 2027
+  - M.Sc. Data Science, Kristu Jayanti College, Bengaluru, second year and currently pursuing
   - BCA, Rosary College, 81%, 2025
   - Professional experience, internships, freelance work, or research after Aston provides it
 - Do not retain four large statistic cards.
@@ -269,7 +269,7 @@ Test at 1440, 1024, 768, 390, and 320px, plus 200% browser zoom.
 ## 10. Existing content mapping
 
 - Aston Rodriguez → wordmark and hero
-- Data Scientist and ML Engineer → hero eyebrow and metadata
+- M.Sc. Data Science Student and ML & Product Builder → hero eyebrow and metadata
 - Current introduction → rewritten hero supporting statement
 - Existing three projects → Selected Work
 - Interactive `/dashboard` → work item and preserved route

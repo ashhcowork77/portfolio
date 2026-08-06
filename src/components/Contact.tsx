@@ -31,7 +31,7 @@ export default function Contact() {
 
         <div className={styles.bottom}>
           <span>© {new Date().getFullYear()} Aston Rodriguez</span>
-          <span>Data Scientist & ML Engineer · Karnataka, India</span>
+          <span>M.Sc. Data Science Student · ML &amp; Product Builder · Karnataka, India</span>
         </div>
       </div>
     </footer>

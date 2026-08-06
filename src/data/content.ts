@@ -3,13 +3,13 @@ import type { Project, SkillCategory } from "@/types/portfolio";
 export const personalInfo = {
   name: "Aston Rodriguez",
   initials: "AR",
-  role: "Data Scientist & ML Engineer",
+  role: "M.Sc. Data Science Student · ML & Product Builder",
   location: "Karnataka, India",
   email: "astonajoy77@gmail.com",
   github: "https://github.com/ashhcowork77",
   linkedin: "https://linkedin.com/in/astonrodriguez",
   education: [
-    { degree: "M.Sc. Data Science", institution: "Kristu Jayanti College", year: "In progress" },
+    { degree: "M.Sc. Data Science", institution: "Kristu Jayanti College, Bengaluru", year: "Second year · Currently pursuing" },
     { degree: "Bachelor of Computer Applications", institution: "Rosary College", year: "2025 · 81%" },
   ],
 };

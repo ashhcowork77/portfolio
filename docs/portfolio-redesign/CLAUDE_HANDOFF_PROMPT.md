@@ -112,7 +112,7 @@ You may preserve or stabilize existing styling, but do not turn the site into a 
 Preserve:
 
 - Aston Rodriguez
-- Data Scientist and ML Engineer positioning
+- M.Sc. Data Science Student and ML & Product Builder positioning
 - Existing projects and technical details
 - About information
 - Education
