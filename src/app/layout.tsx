@@ -10,7 +10,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aston-rodriguez.vercel.app"),
+  metadataBase: new URL("https://aston-rodrigues.vercel.app"),
   title: "Aston Rodrigues — Data Science Student & ML Product Builder",
   description:
     "Aston Rodrigues builds machine-learning systems, data products, and polished digital experiences.",
