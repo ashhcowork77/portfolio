@@ -1,6 +1,6 @@
 .section {
   padding: 98px 0 152px;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .heading {

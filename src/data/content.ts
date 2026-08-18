@@ -1,7 +1,7 @@
 import type { Project, SkillCategory } from "@/types/portfolio";
 
 export const personalInfo = {
-  name: "Aston Rodriguez",
+  name: "Aston Rodrigues",
   initials: "AR",
   role: "M.Sc. Data Science Student · ML & Product Builder",
   location: "Karnataka, India",

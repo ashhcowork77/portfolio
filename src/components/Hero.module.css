@@ -1,6 +1,6 @@
 .hero {
   min-height: 720px;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .inner {
@@ -36,7 +36,7 @@
 
 .title span {
   display: block;
-  color: #969696;
+  color: var(--color-text-muted);
 }
 
 .actions {
@@ -59,24 +59,24 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  border: 1px solid #ededed;
+  border: 1px solid var(--color-border);
   border-radius: 26px;
-  background: #f4f4f4;
-  box-shadow: 0 12px 35px rgb(0 0 0 / 7%);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
 }
 
 .cardBack {
   transform: translate(20px, -13px) rotate(6deg);
-  background: #fafafa;
+  background: var(--color-bg-secondary);
 }
 
 .cardMiddle {
   transform: translate(8px, -5px) rotate(2.5deg);
-  background: #efefef;
+  background: var(--color-surface);
 }
 
 .cardFront {
-  background: #fff;
+  background: var(--color-surface-raised);
 }
 
 .cardImage {
@@ -99,7 +99,7 @@
 }
 
 .cardCaption small {
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 0.82rem;
 }
 

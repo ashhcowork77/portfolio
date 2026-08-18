@@ -8,6 +8,7 @@
 .inner {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   min-height: 100px;
 }
 
@@ -15,7 +16,7 @@
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
-  color: #000;
+  color: var(--color-text);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 2.5rem;
   font-weight: 700;

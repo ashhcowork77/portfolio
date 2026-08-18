@@ -6,7 +6,7 @@
   position: relative;
   overflow: hidden;
   aspect-ratio: 1.98 / 1;
-  background: #f0f0f0;
+  background: var(--color-surface);
 }
 
 .image {
@@ -23,8 +23,8 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  color: #fff;
-  background: #000;
+  color: var(--color-on-accent);
+  background: var(--color-accent);
   opacity: 0;
   transform: translateY(10px);
   transition: opacity 250ms ease, transform 250ms var(--ease-editorial), background 220ms ease;
@@ -50,14 +50,14 @@
 }
 
 .titleRow > span {
-  color: #969696;
+  color: var(--color-text-muted);
   font-size: 0.85rem;
 }
 
 .copy p {
   max-width: 94%;
   margin: 0.32rem 0 0;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 1.05rem;
   line-height: 1.48;
   letter-spacing: -0.018em;
@@ -68,7 +68,7 @@
   flex-wrap: wrap;
   gap: 0.45rem 0.9rem;
   margin-top: 1rem;
-  color: #969696;
+  color: var(--color-text-muted);
   font-size: 0.78rem;
 }
 
@@ -89,7 +89,7 @@
   }
 
   .card a:hover .open:hover {
-    background: #464646;
+    background: var(--color-accent-hover);
   }
 }
 

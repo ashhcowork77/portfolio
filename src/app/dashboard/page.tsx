@@ -8,6 +8,7 @@ import {
   HousePrediction,
   ModelPerformance,
 } from "@/components/dashboard";
+import ThemeToggle from "@/components/ThemeToggle";
 import styles from "./dashboard.module.css";
 
 export default function DashboardPage() {
@@ -23,10 +24,13 @@ export default function DashboardPage() {
               <span className={styles.breadcrumbCurrent}>ML Dashboard</span>
             </div>
           </div>
-          <Link href="/" className={styles.backLink}>
-            <ArrowLeft size={20} weight="regular" aria-hidden="true" />
-            Back to portfolio
-          </Link>
+          <div className={styles.headerActions}>
+            <ThemeToggle />
+            <Link href="/" className={styles.backLink}>
+              <ArrowLeft size={20} weight="regular" aria-hidden="true" />
+              Back to portfolio
+            </Link>
+          </div>
         </div>
       </header>
 

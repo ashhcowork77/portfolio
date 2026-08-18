@@ -1,5 +1,5 @@
 export const metadata = {
-  title: 'ML Analytics Dashboard | Aston Rodriguez',
+  title: 'ML Analytics Dashboard | Aston Rodrigues',
   description: 'Interactive ML dashboard showcasing Flight Fare and House Price prediction models',
 };
 

@@ -25,13 +25,13 @@ export default function Hero() {
             </div>
           </div>
 
-          <div className={styles.visual} aria-label="Selected product work by Aston Rodriguez">
+          <div className={styles.visual} aria-label="Selected product work by Aston Rodrigues">
             <div className={`${styles.card} ${styles.cardBack}`} aria-hidden="true" />
             <div className={`${styles.card} ${styles.cardMiddle}`} aria-hidden="true" />
             <div className={`${styles.card} ${styles.cardFront}`}>
               <Image
                 src="/projects/northline-realty.png"
-                alt="Northline Realty interface designed and built by Aston Rodriguez"
+                alt="Northline Realty interface designed and built by Aston Rodrigues"
                 fill
                 priority
                 loading="eager"
@@ -39,7 +39,7 @@ export default function Hero() {
                 className={styles.cardImage}
               />
               <div className={styles.cardCaption}>
-                <span>Aston Rodriguez</span>
+                <span>Aston Rodrigues</span>
                 <small>Data products · ML systems</small>
               </div>
             </div>

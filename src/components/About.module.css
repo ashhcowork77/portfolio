@@ -1,6 +1,6 @@
 .section {
   padding: 50px 0 142px;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .story {
@@ -9,7 +9,7 @@
   gap: clamp(2rem, 5vw, 5rem);
   align-items: start;
   padding-top: 54px;
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid var(--color-border);
 }
 
 .story h2 {
@@ -24,7 +24,7 @@
 .story > div > p {
   max-width: 680px;
   margin: 0;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 1.05rem;
   line-height: 1.68;
 }
@@ -35,14 +35,14 @@
   gap: clamp(2rem, 5vw, 5rem);
   margin-top: 90px;
   padding-top: 34px;
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid var(--color-border);
 }
 
 .location {
   display: flex;
   gap: 0.6rem;
   align-items: center;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 0.9rem;
 }
 
@@ -53,7 +53,7 @@
 }
 
 .education article span {
-  color: #969696;
+  color: var(--color-text-muted);
   font-size: 0.8rem;
 }
 
@@ -65,7 +65,7 @@
 
 .education p {
   margin: 0;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 0.9rem;
 }
 

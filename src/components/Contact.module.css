@@ -1,8 +1,8 @@
 .footer {
   min-height: 760px;
   display: flex;
-  color: #fff;
-  background: #000;
+  color: var(--color-footer-text);
+  background: var(--color-footer-bg);
 }
 
 .inner {
@@ -36,7 +36,7 @@
 
 .muted {
   margin: 0.15rem 0 52px;
-  color: #969696;
+  color: var(--color-footer-muted);
   font-size: clamp(2.25rem, 3.4vw, 3.5rem);
   font-weight: 500;
   line-height: 1.25;
@@ -55,7 +55,7 @@
   justify-content: space-between;
   gap: 2rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid #333;
+  border-bottom: 1px solid var(--color-footer-border);
   font-size: 1rem;
   transition: color 200ms ease, border-color 200ms ease;
 }
@@ -65,15 +65,15 @@
   justify-content: space-between;
   gap: 2rem;
   padding-top: 2rem;
-  border-top: 1px solid #2b2b2b;
-  color: #969696;
+  border-top: 1px solid var(--color-footer-border);
+  color: var(--color-footer-muted);
   font-size: 0.78rem;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .links a:hover {
-    color: #969696;
-    border-color: #666;
+    color: var(--color-footer-muted);
+    border-color: var(--color-footer-muted);
   }
 }
 

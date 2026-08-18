@@ -1,15 +1,15 @@
 .section {
   padding: 58px 0 150px;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .list {
   margin-top: 42px;
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid var(--color-border);
 }
 
 .item {
-  border-bottom: 1px solid #e5e5e5;
+  border-bottom: 1px solid var(--color-border);
 }
 
 .item summary {
@@ -53,7 +53,7 @@
 .panel p {
   max-width: 440px;
   margin: 0;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 1rem;
   line-height: 1.65;
 }
@@ -71,7 +71,7 @@
 .panel li::before {
   content: "—";
   margin-right: 0.65rem;
-  color: #969696;
+  color: var(--color-text-muted);
 }
 
 .dashboardCallout {
@@ -85,14 +85,14 @@
 .dashboardCallout p {
   max-width: 600px;
   margin: 0;
-  color: #666;
+  color: var(--color-text-secondary);
   font-size: 1.08rem;
   line-height: 1.55;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .item summary:hover h2 {
-    color: #666;
+    color: var(--color-text-secondary);
   }
 }
 

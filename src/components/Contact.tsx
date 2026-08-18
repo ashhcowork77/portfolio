@@ -30,7 +30,7 @@ export default function Contact() {
         </div>
 
         <div className={styles.bottom}>
-          <span>© {new Date().getFullYear()} Aston Rodriguez</span>
+          <span>© {new Date().getFullYear()} Aston Rodrigues</span>
           <span>M.Sc. Data Science Student · ML &amp; Product Builder · Karnataka, India</span>
         </div>
       </div>

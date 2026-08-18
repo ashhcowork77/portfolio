@@ -11,7 +11,7 @@ export default function About() {
           <p className="eyebrow">My story</p>
           <div>
             <h2 id="about-title">
-              I’m Aston Rodriguez, a second-year M.Sc. Data Science student and ML product builder who enjoys taking an idea from messy information to a product people can actually use.
+              I’m Aston Rodrigues, a second-year M.Sc. Data Science student and ML product builder who enjoys taking an idea from messy information to a product people can actually use.
             </h2>
             <p>
               My work moves between machine learning, analytics, and full-stack product engineering. I care about rigorous thinking, clear interfaces, and shipping systems that make complex decisions feel simple.
