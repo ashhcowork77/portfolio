@@ -1,5 +1,6 @@
 .toggle {
   position: relative;
+  pointer-events: auto;
   width: 48px;
   height: 48px;
   flex: 0 0 auto;
