@@ -107,8 +107,9 @@ export const projects: Project[] = [
     tags: ["HTML", "CSS", "JavaScript", "Conversion UX"],
     year: "2026",
     image: "/projects/shaxtti.png",
+    demoUrl: "https://shxtti.vercel.app/",
     repoUrl: "https://github.com/ashh0413/shxtti",
-    status: "Repository",
+    status: "Live",
   },
 ];
 
