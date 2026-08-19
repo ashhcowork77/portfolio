@@ -86,8 +86,9 @@ export const projects: Project[] = [
     tags: ["Next.js", "React Three Fiber", "Three.js", "Framer Motion"],
     year: "2026",
     image: "/projects/3d-daic.png",
+    demoUrl: "https://www.3d-daic.com/",
     repoUrl: "https://github.com/ashh0413/3ddaic-website",
-    status: "Repository",
+    status: "Live",
   },
   {
     id: 7,
