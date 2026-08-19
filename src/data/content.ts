@@ -16,6 +16,16 @@ export const personalInfo = {
 
 export const projects: Project[] = [
   {
+    id: 9,
+    title: "CampusPulse",
+    description: "An ongoing role-based student activity platform where students submit co-curricular work, faculty review it, and administrators manage staff access and audit history.",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    year: "2026",
+    image: "/projects/campuspulse.png",
+    demoUrl: "https://campuspulse-1.vercel.app/",
+    status: "Ongoing",
+  },
+  {
     id: 1,
     title: "Northline Realty",
     description: "A full-stack property platform and lead engine with listings, buyer matching, saved properties, agent profiles, analytics, and a Payload CMS backend.",

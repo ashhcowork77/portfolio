@@ -25,7 +25,10 @@ export default function ProjectCard({ project }: { project: Project }) {
         <div className={styles.copy}>
           <div className={styles.titleRow}>
             <h3>{project.title}</h3>
-            <span>{project.year}</span>
+            <div className={styles.meta}>
+              {project.status === "Ongoing" && <span className={styles.status}>Ongoing</span>}
+              <span>{project.year}</span>
+            </div>
           </div>
           <p>{project.description}</p>
           <div className={styles.tags} aria-label="Technologies used">

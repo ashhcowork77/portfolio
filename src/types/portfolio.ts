@@ -51,7 +51,7 @@ export interface Project {
   businessOutcome?: string;
 }
 
-export type ProjectStatus = 'Live' | 'Repository' | 'Case Study' | 'Demo' | 'Private';
+export type ProjectStatus = 'Live' | 'Ongoing' | 'Repository' | 'Case Study' | 'Demo' | 'Private';
 
 // ============================================
 // Skills
