@@ -4,10 +4,6 @@
 }
 
 .heading {
-  display: grid;
-  grid-template-columns: minmax(160px, 0.58fr) minmax(0, 1.42fr);
-  gap: 3rem;
-  align-items: start;
   margin-bottom: 72px;
 }
 
@@ -18,12 +14,6 @@
   font-weight: 500;
   line-height: 1.38;
   letter-spacing: -0.04em;
-}
-
-.intro {
-  margin: 0;
-  color: var(--color-text-secondary);
-  font-size: 1rem;
 }
 
 .groups {
@@ -120,8 +110,6 @@
   }
 
   .heading {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
     margin-bottom: 48px;
   }
 

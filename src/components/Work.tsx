@@ -16,8 +16,7 @@ export default function Work() {
     <section id="work" className={styles.section} aria-labelledby="work-title">
       <div className="site-shell">
         <Reveal className={styles.heading}>
-          <p className={styles.intro}>Selected work</p>
-          <h2 id="work-title">From models to shipped products.</h2>
+          <h2 id="work-title">Selected work</h2>
         </Reveal>
 
         <div className={styles.groups}>
