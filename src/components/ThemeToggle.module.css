@@ -7,13 +7,12 @@
   display: grid;
   place-items: center;
   padding: 0;
-  border: 1px solid var(--color-border);
+  border: 0;
   border-radius: 50%;
   color: var(--color-text);
-  background: color-mix(in srgb, var(--color-bg) 86%, transparent);
-  backdrop-filter: blur(14px);
+  background: var(--color-surface);
   cursor: pointer;
-  transition: color 220ms ease, background-color 220ms ease, border-color 220ms ease, transform 220ms var(--ease-editorial);
+  transition: background-color 220ms ease, transform 220ms var(--ease-editorial);
 }
 
 .icon {
@@ -43,8 +42,7 @@
 
 @media (hover: hover) and (pointer: fine) {
   .toggle:hover {
-    border-color: var(--color-text-muted);
-    background: var(--color-surface);
+    background: var(--color-surface-raised);
     transform: rotate(7deg);
   }
 }

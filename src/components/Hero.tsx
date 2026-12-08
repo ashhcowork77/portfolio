@@ -10,14 +10,12 @@ export default function Hero() {
 
         <div className={styles.composition}>
           <div className={styles.copy}>
-            <h1 id="hero-title" className={styles.title}>
-              I turn complex data into intelligent products.
-              <span>Machine learning, analytics, and digital systems built for real-world use.</span>
-            </h1>
+            <h1 id="hero-title" className={styles.title}>Data into products.</h1>
+            <p className={styles.summary}>I build machine-learning systems, analytics tools, and full-stack products that people can actually use.</p>
 
             <div className={styles.actions}>
               <a className="pill-button pill-button--dark" href="#work">
-                Recent projects <ArrowUpRight size={19} weight="regular" aria-hidden="true" />
+                See the work <ArrowUpRight size={19} weight="regular" aria-hidden="true" />
               </a>
               <a className="pill-button pill-button--light" href="#about">
                 About Aston <ArrowUpRight size={19} weight="regular" aria-hidden="true" />
@@ -30,8 +28,8 @@ export default function Hero() {
             <div className={`${styles.card} ${styles.cardMiddle}`} aria-hidden="true" />
             <div className={`${styles.card} ${styles.cardFront}`}>
               <Image
-                src="/projects/northline-realty.png"
-                alt="Northline Realty interface designed and built by Aston Rodrigues"
+                src="/projects/student-success-analytics.png"
+                alt="Student Success Analytics faculty dashboard built by Aston Rodrigues"
                 fill
                 priority
                 loading="eager"

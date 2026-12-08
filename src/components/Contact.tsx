@@ -8,9 +8,8 @@ export default function Contact() {
       <div className={`site-shell ${styles.inner}`}>
         <div className={styles.top}>
           <div>
-            <p className={styles.eyebrow}>Start a conversation</p>
-            <h2>Have a project in mind?</h2>
-            <p className={styles.muted}>Let’s make something useful together.</p>
+            <h2>Get in touch</h2>
+            <p className={styles.muted}>Email me about a project or collaboration.</p>
             <a className="pill-button pill-button--light" href={`mailto:${personalInfo.email}`}>
               Email Aston <ArrowUpRight size={20} weight="regular" aria-hidden="true" />
             </a>
@@ -31,7 +30,7 @@ export default function Contact() {
 
         <div className={styles.bottom}>
           <span>© {new Date().getFullYear()} Aston Rodrigues</span>
-          <span>M.Sc. Data Science Student · ML &amp; Product Builder · Karnataka, India</span>
+          <span>M.Sc. Data Science Student · ML &amp; Product Builder · Goa, India</span>
         </div>
       </div>
     </footer>

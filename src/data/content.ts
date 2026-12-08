@@ -4,10 +4,10 @@ export const personalInfo = {
   name: "Aston Rodrigues",
   initials: "AR",
   role: "M.Sc. Data Science Student · ML & Product Builder",
-  location: "Karnataka, India",
+  location: "Goa, India",
   email: "astonajoy77@gmail.com",
-  github: "https://github.com/ashhcowork77",
-  linkedin: "https://linkedin.com/in/astonrodriguez",
+  github: "https://github.com/ashh0413",
+  linkedin: "https://www.linkedin.com/in/aston-rodrigues-842aaa201/",
   education: [
     { degree: "M.Sc. Data Science", institution: "Kristu Jayanti College, Bengaluru", year: "Second year · Currently pursuing" },
     { degree: "Bachelor of Computer Applications", institution: "Rosary College", year: "2025 · 81%" },
@@ -16,14 +16,36 @@ export const personalInfo = {
 
 export const projects: Project[] = [
   {
+    id: 10,
+    title: "Student Success Analytics",
+    description: "A human-reviewed early-warning research prototype built from OULAD day-40 data, with four-model comparison, calibrated support tiers, SHAP explanations, and a subgroup audit.",
+    tags: ["Python", "Scikit-learn", "SHAP", "Streamlit"],
+    year: "2026",
+    image: "/projects/student-success-analytics.png",
+    repoUrl: "https://github.com/ashh0413/college-project",
+    status: "Case Study",
+    category: "Data & AI",
+  },
+  {
+    id: 11,
+    title: "venvai",
+    description: "An installable earbud voice assistant that records from a chosen microphone, uses Gemini for transcription and response, and speaks back through connected earbuds.",
+    tags: ["Next.js", "Gemini", "Web Audio", "Media Session"],
+    year: "2026",
+    image: "/projects/venvai.jpg",
+    status: "Prototype",
+    category: "Data & AI",
+  },
+  {
     id: 9,
     title: "CampusPulse",
-    description: "An ongoing role-based student activity platform where students submit co-curricular work, faculty review it, and administrators manage staff access and audit history.",
+    description: "A role-based student activity system with server-enforced permissions, faculty review, staff administration, audit history, and conflict-safe approvals.",
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     year: "2026",
     image: "/projects/campuspulse.png",
     demoUrl: "https://campuspulse-1.vercel.app/",
     status: "Ongoing",
+    category: "Product Systems",
   },
   {
     id: 1,
@@ -35,6 +57,7 @@ export const projects: Project[] = [
     demoUrl: "https://task2-frontend-kyev.vercel.app/",
     repoUrl: "https://github.com/ashhcowork77/task2",
     status: "Live",
+    category: "Product Systems",
   },
   {
     id: 2,
@@ -46,6 +69,7 @@ export const projects: Project[] = [
     demoUrl: "https://task1-frontend-vccd.vercel.app/",
     repoUrl: "https://github.com/ashhcowork77/task1",
     status: "Live",
+    category: "Client & Creative",
   },
   {
     id: 3,
@@ -57,6 +81,7 @@ export const projects: Project[] = [
     demoUrl: "https://langapp-rust.vercel.app/",
     repoUrl: "https://github.com/ashh0413/langapp",
     status: "Live",
+    category: "Product Systems",
   },
   {
     id: 4,
@@ -67,6 +92,7 @@ export const projects: Project[] = [
     image: "/projects/skeletron-music.png",
     demoUrl: "https://www.skeletronmusic.com/",
     status: "Live",
+    category: "Client & Creative",
   },
   {
     id: 5,
@@ -78,6 +104,7 @@ export const projects: Project[] = [
     demoUrl: "https://hospedaria-venite.vercel.app/",
     repoUrl: "https://github.com/ashh0413/hospedaria-venite",
     status: "Live",
+    category: "Client & Creative",
   },
   {
     id: 6,
@@ -89,27 +116,28 @@ export const projects: Project[] = [
     demoUrl: "https://www.3d-daic.com/",
     repoUrl: "https://github.com/ashh0413/3ddaic-website",
     status: "Live",
+    category: "Client & Creative",
+  },
+];
+
+export const additionalProjects = [
+  {
+    title: "Outreach Desk",
+    description: "A private, review-first outreach workspace with Gmail OAuth, delivery safeguards, reply triage, and a Neon-backed send ledger.",
+    tags: ["Next.js", "Gmail API", "Neon", "Vercel Schedules"],
+    href: "https://github.com/ashh0413/outreach-desk",
   },
   {
-    id: 7,
     title: "Malaika Flipbook",
-    description: "An immersive digital storybook with realistic 3D page turns, drag and swipe navigation, audio, fullscreen mode, and responsive reading layouts.",
-    tags: ["JavaScript", "CSS 3D", "Web Audio", "Interaction Design"],
-    year: "2026",
-    image: "/projects/malaika-flipbook.png",
-    demoUrl: "https://malaika-woad.vercel.app/",
-    status: "Live",
+    description: "A responsive digital storybook with 3D page turns, touch navigation, audio, and fullscreen reading.",
+    tags: ["JavaScript", "CSS 3D", "Web Audio"],
+    href: "https://malaika-woad.vercel.app/",
   },
   {
-    id: 8,
     title: "Shaxtti Bar & Kitchen",
-    description: "A cinematic multi-page hospitality experience with a cocktail story, events, gallery, mobile-first navigation, and a WhatsApp reservation funnel.",
-    tags: ["HTML", "CSS", "JavaScript", "Conversion UX"],
-    year: "2026",
-    image: "/projects/shaxtti.png",
-    demoUrl: "https://shxtti.vercel.app/",
-    repoUrl: "https://github.com/ashh0413/shxtti",
-    status: "Live",
+    description: "A multi-page hospitality site with events, gallery, mobile navigation, and a WhatsApp reservation path.",
+    tags: ["HTML", "CSS", "JavaScript"],
+    href: "https://shxtti.vercel.app/",
   },
 ];
 

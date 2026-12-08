@@ -4,11 +4,10 @@ import type { Project } from "@/types/portfolio";
 import styles from "./ProjectCard.module.css";
 
 export default function ProjectCard({ project }: { project: Project }) {
-  const href = project.demoUrl ?? project.repoUrl ?? project.link ?? "#";
+  const href = project.demoUrl ?? project.repoUrl ?? project.link;
 
-  return (
-    <article className={styles.card}>
-      <a href={href} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
+  const content = (
+    <>
         <div className={styles.media}>
           <Image
             src={project.image}
@@ -17,16 +16,18 @@ export default function ProjectCard({ project }: { project: Project }) {
             sizes="(max-width: 760px) 100vw, 48vw"
             className={styles.image}
           />
-          <span className={styles.open} aria-hidden="true">
-            <ArrowUpRight size={21} weight="regular" />
-          </span>
+          {href && (
+            <span className={styles.open} aria-hidden="true">
+              <ArrowUpRight size={21} weight="regular" />
+            </span>
+          )}
         </div>
 
         <div className={styles.copy}>
           <div className={styles.titleRow}>
-            <h3>{project.title}</h3>
+            <h4>{project.title}</h4>
             <div className={styles.meta}>
-              {project.status === "Ongoing" && <span className={styles.status}>Ongoing</span>}
+              {project.status !== "Live" && <span className={styles.status}>{project.status}</span>}
               <span>{project.year}</span>
             </div>
           </div>
@@ -35,7 +36,16 @@ export default function ProjectCard({ project }: { project: Project }) {
             {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
           </div>
         </div>
-      </a>
+    </>
+  );
+
+  return (
+    <article className={styles.card}>
+      {href ? (
+        <a href={href} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
+          {content}
+        </a>
+      ) : content}
     </article>
   );
 }

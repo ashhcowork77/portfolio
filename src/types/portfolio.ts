@@ -49,9 +49,11 @@ export interface Project {
   status: ProjectStatus;
   userOutcome?: string;
   businessOutcome?: string;
+  category: ProjectCategory;
 }
 
-export type ProjectStatus = 'Live' | 'Ongoing' | 'Repository' | 'Case Study' | 'Demo' | 'Private';
+export type ProjectStatus = 'Live' | 'Ongoing' | 'Repository' | 'Case Study' | 'Demo' | 'Private' | 'Prototype';
+export type ProjectCategory = 'Data & AI' | 'Product Systems' | 'Client & Creative';
 
 // ============================================
 // Skills

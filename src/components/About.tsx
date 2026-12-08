@@ -8,13 +8,11 @@ export default function About() {
     <section id="about" className={styles.section} aria-labelledby="about-title">
       <div className="site-shell">
         <Reveal className={styles.story}>
-          <p className="eyebrow">My story</p>
+          <p className={styles.intro}>About</p>
           <div>
-            <h2 id="about-title">
-              I’m Aston Rodrigues, a second-year M.Sc. Data Science student and ML product builder who enjoys taking an idea from messy information to a product people can actually use.
-            </h2>
+            <h2 id="about-title">I build across the whole path from evidence to interface.</h2>
             <p>
-              My work moves between machine learning, analytics, and full-stack product engineering. I care about rigorous thinking, clear interfaces, and shipping systems that make complex decisions feel simple.
+              I’m Aston Rodrigues, a second-year M.Sc. Data Science student in Bengaluru from Goa. My work moves between machine learning, analytics, and full-stack engineering. I care about responsible evaluation, clear interfaces, and systems that hold up beyond the demo.
             </p>
           </div>
           <a className="pill-button pill-button--light" href={`mailto:${personalInfo.email}`}>

@@ -20,10 +20,98 @@
   letter-spacing: -0.04em;
 }
 
+.intro {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+}
+
+.groups {
+  display: grid;
+  gap: 144px;
+}
+
+.groupHeading,
+.additionalHeading {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.58fr) minmax(0, 1.42fr);
+  gap: 3rem;
+  align-items: start;
+  margin-bottom: 48px;
+}
+
+.groupHeading h3,
+.additionalHeading h3 {
+  margin: 0;
+  font-size: clamp(1.65rem, 2.25vw, 2.2rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.groupHeading p,
+.additionalHeading p {
+  max-width: 620px;
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 80px clamp(2rem, 5vw, 4.5rem);
+}
+
+.additional {
+  margin-top: 144px;
+  padding: 56px;
+  background: var(--color-bg-secondary);
+}
+
+.additionalList {
+  display: grid;
+}
+
+.additionalList a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: center;
+  padding: 30px 0;
+  color: inherit;
+  border-bottom: 2px solid var(--color-surface);
+}
+
+.additionalList a:last-child {
+  border-bottom: 0;
+}
+
+.additionalList h4 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.additionalList p {
+  max-width: 760px;
+  margin: 0.45rem 0 0;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+}
+
+.additionalList span {
+  display: block;
+  margin-top: 0.75rem;
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .additionalList a:hover h4 {
+    color: var(--color-accent);
+  }
 }
 
 @media (max-width: 760px) {
@@ -37,6 +125,17 @@
     margin-bottom: 48px;
   }
 
+  .groups {
+    gap: 96px;
+  }
+
+  .groupHeading,
+  .additionalHeading {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 34px;
+  }
+
   .heading h2 {
     margin: 0;
     font-size: 2.1rem;
@@ -45,5 +144,15 @@
   .grid {
     grid-template-columns: 1fr;
     gap: 56px;
+  }
+
+  .additional {
+    margin-top: 96px;
+    padding: 34px 22px;
+  }
+
+  .additionalList a {
+    gap: 1rem;
+    padding: 24px 0;
   }
 }

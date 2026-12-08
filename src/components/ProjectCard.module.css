@@ -41,7 +41,7 @@
   gap: 1.5rem;
 }
 
-.titleRow h3 {
+.titleRow h4 {
   margin: 0;
   font-size: 1.5rem;
   font-weight: 500;
@@ -55,18 +55,17 @@
   gap: 0.65rem;
   color: var(--color-text-muted);
   font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .status {
-  padding: 0.25rem 0.55rem;
-  border: 1px solid var(--color-border);
+  padding: 0.3rem 0.6rem;
   border-radius: 999px;
   color: var(--color-text-secondary);
-  font-size: 0.7rem;
+  background: var(--color-surface);
+  font-size: 0.875rem;
   font-weight: 600;
   line-height: 1;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .copy p {
@@ -84,7 +83,7 @@
   gap: 0.45rem 0.9rem;
   margin-top: 1rem;
   color: var(--color-text-muted);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
 }
 
 .tags span:not(:last-child)::after {
@@ -124,8 +123,13 @@
     padding-top: 18px;
   }
 
-  .titleRow h3 {
+  .titleRow h4 {
     font-size: 1.35rem;
+  }
+
+  .titleRow {
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
   }
 
   .copy p {

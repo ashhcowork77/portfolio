@@ -3,13 +3,21 @@
   background: var(--color-bg);
 }
 
+.heading {
+  margin: 0 0 32px;
+  font-size: clamp(2rem, 3.15vw, 2.75rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
 .list {
-  margin-top: 42px;
-  border-top: 1px solid var(--color-border);
+  display: grid;
+  gap: 16px;
 }
 
 .item {
-  border-bottom: 1px solid var(--color-border);
+  padding-inline: clamp(1rem, 3vw, 2.5rem);
+  background: var(--color-bg-secondary);
 }
 
 .item summary {
@@ -26,9 +34,9 @@
   display: none;
 }
 
-.item h2 {
+.category {
   margin: 0;
-  font-size: clamp(2rem, 3.15vw, 2.75rem);
+  font-size: clamp(1.4rem, 2.25vw, 2rem);
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: -0.04em;
@@ -36,11 +44,17 @@
 
 .caret {
   flex: 0 0 auto;
+  width: 12px;
+  height: 12px;
+  margin-inline-end: 4px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-3px) rotate(45deg);
   transition: transform 350ms var(--ease-editorial);
 }
 
 .item[open] .caret {
-  transform: rotate(180deg);
+  transform: translateY(3px) rotate(225deg);
 }
 
 .panel {
@@ -58,20 +72,8 @@
   line-height: 1.65;
 }
 
-.panel ul {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.72rem 2rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 1rem;
-}
-
-.panel li::before {
-  content: "—";
-  margin-right: 0.65rem;
-  color: var(--color-text-muted);
+.panel .tools {
+  color: var(--color-text);
 }
 
 .dashboardCallout {
@@ -91,7 +93,7 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .item summary:hover h2 {
+  .item summary:hover .category {
     color: var(--color-text-secondary);
   }
 }
@@ -105,20 +107,14 @@
     min-height: 82px;
   }
 
-  .item h2 {
-    font-size: 1.8rem;
+  .item summary {
+    gap: 1rem;
   }
 
   .panel {
     grid-template-columns: 1fr;
     gap: 1.5rem;
-    padding: 0 0 36px;
-  }
-
-  .panel ul {
-    grid-template-columns: 1fr 1fr;
-    gap: 0.6rem 1rem;
-    font-size: 0.9rem;
+    padding: 0 0 46px;
   }
 
   .dashboardCallout {
